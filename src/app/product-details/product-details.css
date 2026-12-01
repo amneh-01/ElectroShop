@@ -13,7 +13,7 @@
 
 h1 {
   text-align: center;
-  color: darkolivegreen;
+  color: rgb(0, 115, 255);
   margin: 25px;
 }
 
@@ -41,7 +41,7 @@ h1 {
 }
 
 .information h2 {
-  color: darkolivegreen;
+  color: rgb(0, 115, 255);
 }
 
 .information p {

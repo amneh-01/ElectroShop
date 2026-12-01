@@ -1,6 +1,6 @@
 h1 {
   text-align: center;
-  color: darkolivegreen;
+  color:  rgb(0, 115, 255);
 }
 
 .products {
@@ -13,8 +13,8 @@ h1 {
 
 .product {
   width: 230px;
-  background-color: #f8f6ee;
-  border: 1px solid #e8ebd9;
+  background-color: #d9e9eb;
+  border: 1px solid #d9e9eb;
   border-radius: 12px;
   padding: 20px;
   text-align: center;
@@ -27,7 +27,7 @@ h1 {
 }
 
 .product h2 {
-  color: darkolivegreen;
+  color:  rgb(0, 115, 255);
 }
 
 .available {
@@ -39,7 +39,7 @@ h1 {
 }
 
 button {
-  background-color: darkolivegreen;
+  background-color:  rgb(0, 115, 255);
   color: white;
   border: none;
   padding: 10px 20px;
@@ -48,5 +48,5 @@ button {
 }
 
 button:hover {
-  background-color: #3d4f23;
+  background-color: rgb(0, 115, 255);
 }

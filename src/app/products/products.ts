@@ -14,7 +14,7 @@ export const products: {
     name: "Laptop",
     description: "High-performance laptop",
     price: 750,
-    image: "images/OIP.webp",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: true,
     category: "Computers",
     discount: 10
@@ -24,7 +24,7 @@ export const products: {
     name: "Smartphone",
     description: "Latest smartphone",
     price: 450,
-    image: "images/61Q6BzH+4vL._AC_SL1000_.jpg",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: true,
     category: "Electronics",
     discount: 10
@@ -34,7 +34,7 @@ export const products: {
     name: "Headphones",
     description: "Wireless headphones",
     price: 80,
-    image: "images/71NlbTSqHbL._AC_.jpg",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: true,
     category: "Accessories",
     discount: 10
@@ -44,7 +44,7 @@ export const products: {
     name: "Smart Watch",
     description: "Smart fitness watch",
     price: 180,
-    image: "images/smartwatch-huawei-watch-air-zrodlo-huawei-5.jpg",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: true,
     category: "Accessories",
     discount: 20
@@ -54,7 +54,7 @@ export const products: {
     name: "Tablet",
     description: "Portable touchscreen tablet",
     price: 300,
-    image: "images/616SXS5m0eL._AC_SL1500_.jpg",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: false,
     category: "Electronics",
     discount: 5
@@ -64,7 +64,7 @@ export const products: {
     name: "Keyboard",
     description: "Computer keyboard",
     price: 65,
-    image: "images/HP-125-Keyboard_28380c26-0caf-4c8c-b1b1-6c2410547a0d.9bd3c88a84953f565afe8b5a4265e6a6.avif",
+    image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg",
     isAvailable: true,
     category: "Accessories"
   }

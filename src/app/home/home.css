@@ -1,5 +1,5 @@
 .hero {
-  background-color: #e8ebd9;
+  background-color: #d9e9eb;
   text-align: center;
   padding: 60px 20px;
   border-radius: 12px;
@@ -7,12 +7,12 @@
 }
 
 .hero h1 {
-  color: darkolivegreen;
+  color: rgb(0, 115, 255);
   font-size: 40px;
 }
 
 .hero h2 {
-  color: #3d4f23;
+  color:#003f76;
   font-size: 25px;
 }
 
@@ -23,7 +23,7 @@
 }
 
 .hero a {
-  background-color: darkolivegreen;
+  background-color:  rgb(0, 115, 255);
   color: white;
   text-decoration: none;
   padding: 12px 25px;
@@ -33,11 +33,11 @@
 }
 
 .hero a:hover {
-  background-color: #3d4f23;
+  background-color: #003f76;
 }
 
 .offers {
-  background-color: darkolivegreen;
+  background-color:  rgb(0, 115, 255);
   color: white;
   text-align: center;
   padding: 30px;

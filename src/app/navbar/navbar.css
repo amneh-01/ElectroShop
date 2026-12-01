@@ -3,7 +3,7 @@ nav {
   display: flex;
   justify-content: center;
   gap: 30px;
-  background-color: #e8ebd9;
+  background-color: #d9e9eb;
   padding: 20px;
 }
 
@@ -15,11 +15,11 @@ nav a {
 }
 
 nav a:hover {
-  color: darkolivegreen;
+  color:  rgb(0, 115, 255);
 }
 
 .active {
-  color: darkolivegreen;
+  color:  rgb(0, 115, 255);
   font-weight: bold;
-  border-bottom: 2px solid darkolivegreen;
+  border-bottom: 2px solid  rgb(0, 115, 255);
 }
