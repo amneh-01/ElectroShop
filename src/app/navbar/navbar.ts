@@ -8,6 +8,6 @@ import { Component } from '@angular/core';
 })
 export class Navbar {
 
-  selectedPage: string = 'Home';
+ /* selectedPage: string = 'Home';*/
 
 }

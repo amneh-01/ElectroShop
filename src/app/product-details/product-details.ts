@@ -1,4 +1,6 @@
-import { Component,  Input, Output, EventEmitter, signal } from '@angular/core';
+import { Component,  Input, Output, EventEmitter, signal  } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
+import { products } from '../products/products';
 
 @Component({
   selector: 'app-product-details',
@@ -7,7 +9,7 @@ import { Component,  Input, Output, EventEmitter, signal } from '@angular/core';
   templateUrl: './product-details.html',
 })
 export class ProductDetails {
-
+/* Task2
  productName: string = 'Laptop';
   productDescription: string = 'Dell Laptop, Core i7, 16GB RAM';
   productPrice: number = 850;
@@ -28,7 +30,7 @@ export class ProductDetails {
   getFinalPrice(): number {
     return this.productPrice -
       (this.productPrice * this.discountPercentage / 100);
-  }
+  }*/
 
 /*  @Input() productName: string = '';
   @Input() productDescription: string = '';
@@ -60,4 +62,24 @@ export class ProductDetails {
   }
 */
 
+
+/* Task5 */
+ productId: number = 0;
+  selectedProduct: any = null;
+
+  constructor(private route: ActivatedRoute) {}
+
+  ngOnInit(): void {
+
+    this.productId = Number(
+      this.route.snapshot.paramMap.get('id')
+    );
+
+    for (let item of products) {
+      if (item.id === this.productId) {
+        this.selectedProduct = item;
+        break;
+      }
+    }
+  }
 }
