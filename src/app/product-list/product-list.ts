@@ -15,7 +15,7 @@ export interface Product{
 })
 export class ProductList {
 
-/* products: Product[] = [
+products: Product[] = [
     {name: "Laptop", description: "High-performance laptop", price: 750, image: "https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg", isAvailable: true},
     {name: "Smartphone", description: "Latest smartphone", price: 450, image: "https://image.lexica.art/full_jpg/f0bceab4-02dd-4614-9b4d-bfc9f78c1f89", isAvailable: true},
     {name: "Headphones", description: "Wireless headphones", price: 80, image: "https://tse3.mm.bing.net/th/id/OIP.DAKDsEAFDcgriUsO3wFd2AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3", isAvailable: true},
@@ -25,9 +25,9 @@ export class ProductList {
 
   buyNow(productName: string){
     alert("You bought: " + productName);
-  }*/
+  }
 
-    products=[{id:1, name:"Laptop",price:850, category:"Electronics", isAvailable:true, discount:0.15,image:"https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg"},
+  /*  products=[{id:1, name:"Laptop",price:850, category:"Electronics", isAvailable:true, discount:0.15,image:"https://static.vecteezy.com/system/resources/thumbnails/035/546/654/small_2x/ai-generated-vibrant-display-high-performance-gaming-ai-generated-laptop-template-photo.jpg"},
               {id:2,name:"Smartphone",price:450,category:"Electronics",isAvailable:true,discount:0,image:"https://image.lexica.art/full_jpg/f0bceab4-02dd-4614-9b4d-bfc9f78c1f89"},
               {id:3,name:"Headphones",price:120,category:"Accessories",isAvailable:false,discount:0.1,image:"https://tse3.mm.bing.net/th/id/OIP.DAKDsEAFDcgriUsO3wFd2AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"},
               {id:4,name:"Smart Watch	",price:180,category:"Accessories",isAvailable:true,discount:0.2,image:"https://www.bing.com/th/id/OIF.TNlchMUeS2r7VPJg5ZXmSA?w=193&h=195&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"},
@@ -39,7 +39,7 @@ export class ProductList {
             ];
 
 orderStatus :string="jj";
-selectedCategory: string = 'Electronics';
+selectedCategory: string = 'Electronics';*/
 
 
 }

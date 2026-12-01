@@ -8,7 +8,7 @@ import { Component,  Input, Output, EventEmitter, signal } from '@angular/core';
 })
 export class ProductDetails {
 
- /*productName: string = 'Laptop';
+ productName: string = 'Laptop';
   productDescription: string = 'Dell Laptop, Core i7, 16GB RAM';
   productPrice: number = 850;
   discountPercentage: number = 10;
@@ -28,9 +28,9 @@ export class ProductDetails {
   getFinalPrice(): number {
     return this.productPrice -
       (this.productPrice * this.discountPercentage / 100);
-  }*/
+  }
 
-  @Input() productName: string = '';
+/*  @Input() productName: string = '';
   @Input() productDescription: string = '';
   @Input() productPrice: number = 0;
   @Input() productAvailability: boolean = false;
@@ -58,6 +58,6 @@ export class ProductDetails {
       quantity: this.quantity()
     });
   }
-
+*/
 
 }

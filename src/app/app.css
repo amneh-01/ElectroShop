@@ -1,4 +1,4 @@
-/*body {
+body {
   font-family: Arial, sans-serif;
 }
 
@@ -24,13 +24,46 @@ button:hover {
 button:disabled {
   background-color: gray;
   cursor: not-allowed;
-}*/
+}
+
 
 /* --- Task 4---*/
 
 /* Products Container */
 
-
+/*
 .card {
   width: 18rem;
 }
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-title {
+  font-weight: bold;
+  min-height: 25px;
+}
+
+.card-body p {
+  margin: 0;
+}
+
+.product-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.product-badges .badge {
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.card-body button {
+  width: 100%;
+  margin-top: auto;
+}*/

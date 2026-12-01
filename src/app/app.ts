@@ -7,7 +7,7 @@ import { Component, signal } from '@angular/core';
   templateUrl: './app.html',
 })
 export class App {
-  /*protected readonly title = signal('ElectroShop3');
+  protected readonly title = signal('ElectroShop3');
 
   productName = signal('Laptop');
   productDescription = signal('Dell Laptop, Core i7, 16GB RAM');
@@ -42,12 +42,12 @@ export class App {
     this.productDescription.set('Dell Laptop, Core i7, 16GB RAM');
     this.productPrice.set(850);
     this.productAvailability.set(true);
-  }*/
+  }
 
 
 /*-----  Task 4 ---*/
 
-  storeName: string = "ElectroShop";
+ /* storeName: string = "ElectroShop";
 
   isStoreOpen: boolean = true;
 
@@ -76,7 +76,7 @@ export class App {
 
   selectPage(page: string): void {
     this.selectedPage = page;
-  }
+  }*/
 
 
 
