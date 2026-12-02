@@ -1,6 +1,7 @@
-import { Component,  Input, Output, EventEmitter, signal  } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { products } from '../products/products';
+import { ProductService } from '../services/product.service';
+import { Product } from '../models/product.model';
 
 @Component({
   selector: 'app-product-details',
@@ -8,7 +9,7 @@ import { products } from '../products/products';
   styleUrl: './product-details.css',
   templateUrl: './product-details.html',
 })
-export class ProductDetails {
+export class ProductDetails implements OnInit {
 /* Task2
  productName: string = 'Laptop';
   productDescription: string = 'Dell Laptop, Core i7, 16GB RAM';
@@ -28,7 +29,7 @@ export class ProductDetails {
   }
 
   getFinalPrice(): number {
-    return this.productPrice -
+    return this.productPrice
       (this.productPrice * this.discountPercentage / 100);
   }*/
 
@@ -64,7 +65,7 @@ export class ProductDetails {
 
 
 /* Task5 */
- productId: number = 0;
+/* productId: number = 0;
   selectedProduct: any = null;
 
   constructor(private route: ActivatedRoute) {}
@@ -81,5 +82,23 @@ export class ProductDetails {
         break;
       }
     }
+  }*/
+
+
+
+  productService = inject(ProductService);
+  route = inject(ActivatedRoute);//جبت رقم المنتج من الرابط
+
+  productId: number = 0;
+  selectedProduct: Product | undefined;
+
+  ngOnInit(): void {
+
+    this.productId = Number(
+      this.route.snapshot.paramMap.get('id')//استخرجنا رقم المنتج
+    );
+
+    this.selectedProduct =
+      this.productService.getProductById(this.productId);//ببعث رقم المنتج للسيرفيس والسيرفيس ببحث عنه وبرجع المنتج المطلوب
   }
 }
