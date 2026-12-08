@@ -1,0 +1,44 @@
+
+.not-found {
+    text-align: center;
+    padding: 80px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.not-found h1 {
+    font-size: 120px;
+    color: #52796F;
+    margin: 0;
+    font-weight: 700;
+}
+
+.not-found h2 {
+    font-size: 32px;
+    color: #344E41;
+    font-weight: 600;
+}
+
+.not-found p {
+    color: #6B7D70;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.not-found button {
+    background-color: #52796F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 25px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.not-found button:hover {
+    background-color: #344E41;
+    transform: translateY(-3px);
+}

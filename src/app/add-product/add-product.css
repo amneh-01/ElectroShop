@@ -1,0 +1,95 @@
+
+.add-product {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E4D9;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(52, 78, 65, 0.08);
+    font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+    color: #344E41;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #344E41;
+    font-weight: 500;
+}
+
+input,
+textarea,
+select {
+    padding: 12px;
+    border: 1px solid #D8E4D9;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFFFFF;
+    color: #344E41;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #52796F;
+    box-shadow: 0 0 0 3px rgba(82, 121, 111, 0.12);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    color: #344E41;
+}
+
+button {
+    background-color: #52796F;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #344E41;
+}
+
+button:disabled {
+    background-color: #CCC;
+    cursor: not-allowed;
+}
+
+.back-btn {
+    background-color: #EDF3ED;
+    color: #344E41;
+    border: 1px solid #D8E4D9;
+}
+
+.back-btn:hover {
+    background-color: #D8E4D9;
+}

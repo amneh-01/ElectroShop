@@ -1,0 +1,102 @@
+
+.products {
+    margin: 40px 5%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.products h1 {
+    color: #344E41;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAE5;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(52, 78, 65, 0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(52, 78, 65, 0.13);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    color: #344E41;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.product-card p {
+    color: #6B7D70;
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.available {
+    border: 2px solid #84A98C;
+}
+
+.unavailable {
+    border: 2px solid #D89B9B;
+    background-color: #F8F8F5;
+}
+
+.discounted {
+    box-shadow: 0 4px 15px rgba(82, 121, 111, 0.2);
+}
+
+.product-card p[style] {
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+.product-card button:first-of-type {
+    background-color: #52796F;
+    color: white;
+}
+
+.product-card button:last-of-type {
+    background-color: #FCECEC;
+    color: #B42318;
+}
+
+.product-card button:first-of-type:hover {
+    background-color: #344E41;
+}
+
+.product-card button:last-of-type:hover {
+    background-color: #B42318;
+    color: white;
+}
