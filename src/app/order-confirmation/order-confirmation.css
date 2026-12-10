@@ -1,0 +1,111 @@
+
+.confirmation {
+    min-height: 65vh;
+    background: #f4f6f2;
+    padding: 64px 18px;
+    display: grid;
+    place-items: center;
+    color: #20352f;
+}
+
+/* Confirmation Card */
+.confirm-card {
+    background: white;
+    width: min(600px, 100%);
+    box-sizing: border-box;
+    padding: 46px;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px #22382d12;
+}
+
+/* Success Icon */
+.check {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #e5f0e8;
+    color: #3d7658;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+/* Labels */
+.confirm-card > span,
+.delivery > span {
+    color: #698476;
+    font-size: 11px;
+    letter-spacing: .16em;
+    font-weight: 800;
+}
+
+/* Heading */
+.confirm-card h1 {
+    font: 700 40px/1.12 Georgia, serif;
+    margin: 12px 0;
+}
+
+/* Intro */
+.intro {
+    color: #75847c;
+    line-height: 1.7;
+}
+
+/* Order Summary */
+.summary {
+    border-top: 1px solid #e7ece7;
+    border-bottom: 1px solid #e7ece7;
+    padding: 15px 0;
+    margin: 28px 0;
+}
+
+.summary h2 {
+    font: 700 21px Georgia, serif;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 9px 0;
+    font-size: 14px;
+}
+
+.summary-row small {
+    color: #819087;
+}
+
+/* Grand Total */
+.grand {
+    border-top: 1px solid #edf0ed;
+    margin-top: 8px;
+    padding-top: 16px;
+    font-weight: 700;
+}
+
+/* Delivery Details */
+.delivery p {
+    line-height: 1.7;
+    color: #52665c;
+}
+
+/* Link */
+.confirm-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #345b4e;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .confirm-card {
+        padding: 28px 22px;
+    }
+
+    .confirm-card h1 {
+        font-size: 33px;
+    }
+}

@@ -1,0 +1,86 @@
+
+<section class="confirmation">
+
+    @if(order) {
+        <div class="confirm-card">
+
+            <div class="check">✓</div>
+
+            <span>
+                ORDER CONFIRMED · #{{order.orderId}}
+            </span>
+
+            <h1>Thank you, {{order.name}}.</h1>
+
+            <p class="intro">
+                Your order is on its way to our team. We’ll prepare your new tech for delivery.
+            </p>
+
+            <div class="summary">
+
+                <h2>Order summary</h2>
+
+                @for(item of order.items; track item.product.id) {
+                    <div class="summary-row">
+
+                        <span>
+                            {{item.product.title}}
+                            <small>× {{item.quantity}}</small>
+                        </span>
+
+                        <strong>
+                            {{item.product.price*(1-item.product.discountPercentage/100)*item.quantity|currency:'JOD'}}
+                        </strong>
+
+                    </div>
+                }
+
+                <div class="summary-row grand">
+                    <span>Total paid</span>
+
+                    <strong>
+                        {{order.total|currency:'JOD'}}
+                    </strong>
+                </div>
+
+            </div>
+
+            <div class="delivery">
+
+                <span>DELIVERING TO</span>
+
+                <p>
+                    {{order.name}}<br>
+                    {{order.address}}<br>
+                    {{order.phone}}
+                </p>
+
+            </div>
+
+            <a routerLink="/products">
+                Back to the collection
+            </a>
+
+        </div>
+
+    } @else {
+
+        <div class="confirm-card">
+
+            <div class="check">✓</div>
+
+            <h1>Order received</h1>
+
+            <p class="intro">
+                Your confirmation details are no longer available in this browser session.
+            </p>
+
+            <a routerLink="/products">
+                Continue shopping
+            </a>
+
+        </div>
+
+    }
+
+</section>

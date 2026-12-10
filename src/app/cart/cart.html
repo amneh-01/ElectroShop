@@ -1,0 +1,173 @@
+
+<section class="cart-page">
+
+    <div class="page-heading">
+        <span>YOUR BAG</span>
+        <h1>Shopping cart</h1>
+        <p>Review your picks and tell us where to deliver them.</p>
+    </div>
+
+    @if (items.length) {
+
+        <div class="cart-layout">
+
+            <div class="cart-items">
+
+                @for (item of items; track item.product.id) {
+
+                    <article class="cart-item">
+
+                        <img
+                            [src]="item.product.thumbnail"
+                            [alt]="item.product.title"
+                        >
+
+                        <div class="item-info">
+
+                            <small>{{item.product.category}}</small>
+
+                            <h2>{{item.product.title}}</h2>
+
+                            <p>
+                                {{item.product.price * (1-item.product.discountPercentage/100) | currency:'JOD'}}
+                            </p>
+
+                            <label>
+                                Qty
+
+                                <input
+                                    type="number"
+                                    min="1"
+                                    [max]="item.product.stock"
+                                    [value]="item.quantity"
+                                    (change)="service.updateQuantity(item.product.id, +$any($event.target).value)"
+                                >
+                            </label>
+
+                        </div>
+
+                        <div class="line-total">
+
+                            {{item.product.price * (1-item.product.discountPercentage/100) * item.quantity | currency:'JOD'}}
+
+                            <button
+                                type="button"
+                                (click)="service.removeFromCart(item.product.id)"
+                            >
+                                Remove
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                }
+
+                <a routerLink="/products" class="continue">
+                    ← Continue shopping
+                </a>
+
+            </div>
+
+            <aside class="checkout">
+
+                <h2>Delivery details</h2>
+
+                <form (ngSubmit)="submit()">
+
+                    <label>
+                        Full name
+
+                        <input
+                            name="name"
+                            [(ngModel)]="name"
+                            required
+                            autocomplete="name"
+                        >
+                    </label>
+
+                    <label>
+                        Email address
+
+                        <input
+                            name="email"
+                            [(ngModel)]="email"
+                            type="email"
+                            required
+                            autocomplete="email"
+                        >
+                    </label>
+
+                    <label>
+                        Phone number
+
+                        <input
+                            name="phone"
+                            [(ngModel)]="phone"
+                            type="tel"
+                            required
+                            autocomplete="tel"
+                        >
+                    </label>
+
+                    <label>
+                        Delivery address
+
+                        <textarea
+                            name="address"
+                            [(ngModel)]="address"
+                            required
+                            rows="3"
+                            autocomplete="street-address"
+                        ></textarea>
+                    </label>
+
+                    <div class="total">
+
+                        <span>Order total</span>
+
+                        <strong>{{total | currency:'JOD'}}</strong>
+
+                    </div>
+
+                    @if(error) {
+                        <p class="error">{{error}}</p>
+                    }
+
+                    <button
+                        class="place-order"
+                        type="submit"
+                        [disabled]="submitting"
+                    >
+                        {{submitting ? 'Submitting…' : 'Place order'}}
+                    </button>
+
+                    <small>
+                        Order details are submitted securely to DummyJSON.
+                    </small>
+
+                </form>
+
+            </aside>
+
+        </div>
+
+    } @else {
+
+        <div class="empty">
+
+            <div>🛍</div>
+
+            <h2>Your cart is waiting for a spark</h2>
+
+            <p>Find your next favorite device in the collection.</p>
+
+            <a routerLink="/products" class="place-order">
+                Explore products
+            </a>
+
+        </div>
+
+    }
+
+</section>

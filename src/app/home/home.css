@@ -1,18 +1,15 @@
-
 .welcome {
-    background: linear-gradient(135deg, #344E41, #84A98C);
+    background: linear-gradient(135deg, #701c35, #a64d65);
     color: white;
     text-align: center;
     padding: 65px 20px;
     margin: 25px 5%;
     border-radius: 18px;
-    font-family: 'Poppins', sans-serif;
 }
 
 .welcome h1 {
     font-size: 38px;
     margin-bottom: 15px;
-    font-weight: 700;
 }
 
 .welcome p {
@@ -23,15 +20,13 @@
 .featured,
 .statistics {
     margin: 40px 5%;
-    font-family: 'Poppins', sans-serif;
 }
 
 .featured h2,
 .statistics h2 {
-    color: #344E41;
+    color: #701c35;
     margin-bottom: 25px;
     font-size: 26px;
-    font-weight: 600;
 }
 
 .product-list {
@@ -41,18 +36,18 @@
 }
 
 .product-card {
-    background-color: #FFFFFF;
-    border: 1px solid #E5EAE5;
+    background-color: white;
+    border: 1px solid #eee;
     border-radius: 15px;
     padding: 20px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(52, 78, 65, 0.08);
+    box-shadow: 0 4px 15px #0000000d;
     transition: 0.3s;
 }
 
 .product-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(52, 78, 65, 0.13);
+    box-shadow: 0 8px 20px #00000015;
 }
 
 .product-card img {
@@ -62,18 +57,17 @@
 }
 
 .product-card h3 {
-    color: #344E41;
+    color: #333;
     font-size: 20px;
-    font-weight: 600;
 }
 
 .product-card p {
-    color: #52796F;
+    color: #701c35;
     font-weight: bold;
 }
 
 .product-card button {
-    background-color: #52796F;
+    background-color: #701c35;
     color: white;
     border: none;
     border-radius: 8px;
@@ -81,12 +75,10 @@
     width: 100%;
     cursor: pointer;
     font-size: 15px;
-    font-family: 'Poppins', sans-serif;
-    transition: 0.3s;
 }
 
 .product-card button:hover {
-    background-color: #344E41;
+    background-color: #943c55;
 }
 
 .stats-list {
@@ -96,26 +88,20 @@
 }
 
 .stat-card {
-    background-color: #EDF3ED;
+    background-color: #f8edf0;
     border-radius: 15px;
     padding: 25px;
     text-align: center;
-    border-bottom: 4px solid #52796F;
-    transition: 0.3s;
-}
-
-.stat-card:hover {
-    transform: translateY(-5px);
+    border-bottom: 4px solid #701c35;
 }
 
 .stat-card h3 {
-    color: #52796F;
+    color: #555;
     font-size: 17px;
-    font-weight: 500;
 }
 
 .stat-card p {
-    color: #344E41;
+    color: #701c35;
     font-size: 36px;
     font-weight: bold;
     margin: 15px 0;
